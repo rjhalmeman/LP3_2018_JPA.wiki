@@ -30,6 +30,17 @@ No Netbeans
 5.2 copie dentro desse pacote as classes [DAOGenerico.java](https://www.google.com/url?q=https://nuvem.utfpr.edu.br/index.php/s/dgCwjMwxavj8wY2&sa=D&ust=1522176273163000) e [DAOEspecifico.java](https://www.google.com/url?q=https://nuvem.utfpr.edu.br/index.php/s/Sy1aOZpVB7ZW52P&sa=D&ust=1522176273163000)
 
 5.3 mude o nome da classe DAOEspecifico.java para DAOProduto.java
+5.4 ajuste o código
+
+6. crie um pacote chamado GUIs
+6.1 copie a classe GUIProduto.java e a classe GUIListagem.java para dentro desse pacote.
+6.3 Ajuste o código (corrija os erros)
+
+7. instancie na classe classe main a classe GUIProduto.java
+8. copie o pacote icones para o projeto
+9. execute
+
+ 
 
 
 
