@@ -33,7 +33,7 @@ No Netbeans
 5.4 ajuste o código
 
 6. crie um pacote chamado GUIs
-6.1 copie a classe GUIProduto.java e a classe GUIListagem.java para dentro desse pacote.
+6.1 copie a classe [GUIProduto.java](https://github.com/rjhalmeman/LP3_2018_JPA/blob/master/src/GUIs/GUIListagemProduto.java) e a classe GUIListagem.java para dentro desse pacote.
 6.3 Ajuste o código (corrija os erros)
 
 7. instancie na classe classe main a classe GUIProduto.java
